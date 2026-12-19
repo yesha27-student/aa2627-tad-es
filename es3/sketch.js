@@ -43,6 +43,7 @@ let reverse = false, reverseIndice = 0, inizioEsplosione = 0;
 
 async function setup() {
     createCanvas(canvasWidth, canvasHeight);
+    frameRate(60);
     font = await loadFont(nomeFont);
     textFont(font);
     textSize(dimensioneFont);
