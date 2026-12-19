@@ -27,8 +27,8 @@ let ondaCfg = {
     forzaMax: 1.5, forzaMin: 0.5, spintaVert: 1.8, limVx: 7, limVy: 8, gocceColpo: 2
 };
 let esplosioneCfg = {
-    durata: 140, velMin: 6.5, velMax: 11, rotMin: -0.2, rotMax: 0.2,
-    scalaMin: 0.045, scalaMax: 0.08, gocceLettera: 7, attrito: 0.99
+    durata: 175, velMin: 4.5, velMax: 8.5, rotMin: -0.2, rotMax: 0.2,
+    scalaMin: 0.05, scalaMax: 0.09, gocceLettera: 7, attrito: 0.996
 };
 let gocciaCfg = {
     velMin: 3, velMax: 10, dimMin: 16, dimMax: 25, colpoVelMin: 1.5, colpoVelMax: 4.5,
@@ -184,7 +184,7 @@ function draw() {
             l.vx *= esplosioneCfg.attrito;
             l.vy *= esplosioneCfg.attrito;
             l.rot += l.rotVel;
-            l.scala = min(l.scala + l.scalaVel, 2.2);
+            l.scala = min(l.scala + l.scalaVel, 2.6);
         } else if (!esplosione && !esplosaFinita) {
             l.vx = (l.vx + (l.baseX - l.x) * ritornoCfg.richiamo) * ritornoCfg.attrito;
             l.vy = (l.vy + (l.baseY - l.y) * ritornoCfg.richiamo) * ritornoCfg.attrito;
