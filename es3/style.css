@@ -15,4 +15,6 @@ body {
 
 canvas {
   display: block;
+  /* cursore tipografico: una O azzurro neon come bolla d'acqua, senza forme geometriche */
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ctext x='16' y='24' font-family='monospace' font-size='24' text-anchor='middle' fill='%2300e1ff'%3EO%3C/text%3E%3C/svg%3E") 16 16, pointer;
 }
